@@ -42,7 +42,7 @@ firewall-cmd --list-ports
 
 ![firewalld_check](Images/firewalld_check.png)
 
-**Step 5 — Allow Port in Firewall**
+**Step 5 — Allow Port number in Firewall**
 ```
 firewall-cmd --add-port=8080/tcp --permanent
 firewall-cmd --reload
@@ -59,7 +59,7 @@ Output:
 
 Open:
 ```
-http://server-ip:8080
+http://serverip:8080
 ```
 Website loads successfully.
 
