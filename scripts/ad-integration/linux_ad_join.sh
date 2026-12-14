@@ -49,7 +49,7 @@ else
     exit 1
 fi
 
-echo "Installing required packages..."
+echo "Installing required packages"
 
 case $PKG_MANAGER in
     zypper)
@@ -152,8 +152,8 @@ EOF
 chmod 600 /etc/sssd/sssd.conf
 chown root:root /etc/sssd/sssd.conf
 
-systemctl enable sssd
-systemctl restart sssd
+systemctl enable sssd.service
+systemctl restart sssd.service
 
 echo ""
 echo "======================================="
