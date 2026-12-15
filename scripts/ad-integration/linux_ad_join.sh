@@ -49,7 +49,7 @@ else
     exit 1
 fi
 
-echo "Installing required packages"
+echo "Installing required packages for AD integration"
 
 case $PKG_MANAGER in
     zypper)
